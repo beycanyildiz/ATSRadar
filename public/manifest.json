@@ -1,0 +1,48 @@
+{
+    "name": "ATS Radar - CV Optimizasyonu",
+    "short_name": "ATS Radar",
+    "description": "CV'niz radara takılmasın, mülakata dönüşsün! Ücretsiz AI destekli ATS analizi.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#0a0a0f",
+    "theme_color": "#8b5cf6",
+    "orientation": "portrait",
+    "lang": "tr",
+    "icons": [
+        {
+            "src": "/icon-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/icon-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "/icon-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ],
+    "categories": [
+        "productivity",
+        "business",
+        "career"
+    ],
+    "shortcuts": [
+        {
+            "name": "Yeni Analiz",
+            "short_name": "Analiz",
+            "description": "Yeni bir ATS analizi başlat",
+            "url": "/dashboard",
+            "icons": [
+                {
+                    "src": "/icon-192x192.png",
+                    "sizes": "192x192"
+                }
+            ]
+        }
+    ]
+}
